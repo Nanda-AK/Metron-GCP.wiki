@@ -25,5 +25,6 @@ https://www.hostinger.in/tutorials/how-to-install-docker-on-ubuntu
 Step 7:- Install Vagrant 
 https://linuxize.com/post/how-to-install-vagrant-on-ubuntu-18-04/
 
-Step 8:- 
+Step 8:- Install Maven 3.3.9 
+
 
