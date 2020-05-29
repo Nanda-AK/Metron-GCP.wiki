@@ -26,5 +26,10 @@ Step 7:- Install Vagrant
 https://linuxize.com/post/how-to-install-vagrant-on-ubuntu-18-04/
 
 Step 8:- Install Maven 3.3.9 
+sudo apt update
+sudo apt install maven
+mvn -version
+https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-18-04/
+
 
 
