@@ -16,3 +16,14 @@ sudo apt-get update
 sudo apt dist-upgrade
 sudo apt install python2.7 python-pi
 
+Step 5:- Install Ansible==2.6.5 
+pip2 install ansible==2.6.5
+
+Step 6:- Install Docker 
+https://www.hostinger.in/tutorials/how-to-install-docker-on-ubuntu
+
+Step 7:- Install Vagrant 
+https://linuxize.com/post/how-to-install-vagrant-on-ubuntu-18-04/
+
+Step 8:- 
+
