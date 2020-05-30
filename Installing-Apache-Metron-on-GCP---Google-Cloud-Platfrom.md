@@ -58,4 +58,9 @@ Now, check if your JAVA_HOME has been updated to /usr/lib/jvm/java-1.8.0-openjdk
 
 knanda@nanda-deployment-vm-metron-27-may:~$ echo $JAVA_HOME
 
+Step 13:- Key generation on Deployment VM
+ssh-keygen -f ~/.ssh/id_rsa -q -N ""
+cat ~/.ssh/id_rsa.pub
+Copy Pub key to 
+https://console.cloud.google.com/compute/metadata/sshKeys?project=thermal-cathode-276606
 
