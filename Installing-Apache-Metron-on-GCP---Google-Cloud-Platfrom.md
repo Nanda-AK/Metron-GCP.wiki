@@ -64,3 +64,8 @@ cat ~/.ssh/id_rsa.pub
 Copy Pub key to 
 https://console.cloud.google.com/compute/metadata/sshKeys?project=thermal-cathode-276606
 
+Step 14:- Clone metron file from GitHub
+#git clone https://github.com/admodinc/apache-metron_0.7.1-rc2.git
+or git clone 
+
+
