@@ -92,3 +92,14 @@ $GOOGLE_DISK_TYPE = "pd-standard"  #Use "pd-standard" for Standard disks
 If Name change on Vagrant file, same need to be Update Metron VM name on below host file location
 /home/knanda/apache-metron_0.7.1-rc2/metron-deployment/development/centos6/ansible/inventory/host
 
+
+Step 16: 
+Optionally, verify that the requirements are met:  (Search for this platform-info.sh and run from that location) 
+$ metron-deployment/scripts/platform-info.sh
+
+Step 17: Run Vagrant 
+Run { vagrant plugin install vagrant-google vagrant-hostmanager vagrant-cachier }
+$ vagrant up --provider=google or 
+If you need debug output, use this command instead:
+$ env ANSIBLE_ARGS=' -vvvv' vagrant up --provider=google --parallel --debug
+
