@@ -34,7 +34,7 @@ https://linuxize.com/post/how-to-install-apache-maven-on-ubuntu-18-04/
 Step 9:- Install GCC / GCC-C++ 
 sudo apt install gcc (Already installed on the Ubuntu 18-04
 
-Step 10:- 
+Step 10:-  Node Install (Need to install Node 10.x) 
 https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/
 curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 sudo apt install nodejs
