@@ -48,6 +48,14 @@ By default Java 11 is running, tried above to install JDK8, still it shows Java 
 
 Step 12:- set JAVA_HOME
 
-https://www.linuxuprising.com/2019/02/install-any-oracle-java-jdk-version-in.html  
-echo export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_251.     >> on  Source ~/.bashrc
+knanda@nanda-deployment-vm-metron-27-may:~$ cat > ~/.bash_aliases <<EOF
+JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64
+PATH=$JAVA_HOME/bin:$PATH
+EOF
+knanda@nanda-deployment-vm-metron-27-may:~$ source ~/.bashrc
+
+Now, check if your JAVA_HOME has been updated to /usr/lib/jvm/java-1.8.0-openjdk-amd64 by executing:
+
+knanda@nanda-deployment-vm-metron-27-may:~$ echo $JAVA_HOME
+
 
