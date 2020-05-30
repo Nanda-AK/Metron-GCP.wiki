@@ -80,3 +80,15 @@ $GOOGLE_PROJECT_ID = "thermal-cathode-276606"     (Google Project ID)
 $GOOGLE_JSON_KEY_LOCATION = "~/thermal-cathode-276606-8981bcd07875.json"       (JSON Key to be downloaded from GCP -> IAM -> Service Account -> Create Service account and download Key move it to Deployment VM on GCP) 
 $LOCAL_USER = "knanda"
 $LOCAL_SSH_KEY = "~/.ssh/id_rsa"              (Pub key of step 13) 
+
+Step 15b:- Update (Name of metron VM and VM details) 
+$NODE_NAME = "metron-node1-30may"
+$GOODLE_IMAGE = "centos-6-v20200505"
+$GOOGLE_MACHINE_TYPE = "n1-standard-8"
+$GOOGLE_ZONE = "us-central1-f"
+$GOOGLE_DISK_SIZE = 100
+$GOOGLE_DISK_TYPE = "pd-standard"  #Use "pd-standard" for Standard disks
+
+If Name change on Vagrant file, same need to be Update Metron VM name on below host file location
+/home/knanda/apache-metron_0.7.1-rc2/metron-deployment/development/centos6/ansible/inventory/host
+
