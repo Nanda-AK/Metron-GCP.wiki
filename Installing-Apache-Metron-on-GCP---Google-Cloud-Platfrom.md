@@ -69,3 +69,14 @@ Step 14:- Clone metron file from GitHub
 or git clone 
 #git clone https://github.com/Nanda-AK/Metron-GCP.git
 
+
+Step 15:- Edit Vagrantfile
+/home/knanda/apache-metron_0.7.1-rc2/metron-deployment/development/centos6/Vagrantfile
+vi Vagrantfile
+
+Step 15a:- 
+# Customize these global variables
+$GOOGLE_PROJECT_ID = "thermal-cathode-276606"     (Google Project ID) 
+$GOOGLE_JSON_KEY_LOCATION = "~/thermal-cathode-276606-8981bcd07875.json"       (JSON Key to be downloaded from GCP -> IAM -> Service Account -> Create Service account and download Key move it to Deployment VM on GCP) 
+$LOCAL_USER = "knanda"
+$LOCAL_SSH_KEY = "~/.ssh/id_rsa"              (Pub key of step 13) 
