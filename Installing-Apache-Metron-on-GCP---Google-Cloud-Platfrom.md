@@ -45,3 +45,9 @@ Step 11:- Install JDK8
 https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04
 By default Java 11 is running, tried above to install JDK8, still it shows Java 11
 
+
+Step 12:- set JAVA_HOME
+
+https://www.linuxuprising.com/2019/02/install-any-oracle-java-jdk-version-in.html  
+echo export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_251.     >> on  Source ~/.bashrc
+
